@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Prebuilt APKs
+dist/
+
+# Fetched by the build (see fetchSpeechLibrary in app/build.gradle.kts)
+app/libs/*.aar
+app/libs/*.part
+
+# Signing
+*.jks
+*.keystore
+keystore.properties
+
+# OS
+.DS_Store
